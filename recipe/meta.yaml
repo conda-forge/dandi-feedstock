@@ -1,5 +1,5 @@
 {% set name = "dandi" %}
-{% set version = "0.83.0" %}
+{% set version = "0.84.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 88093b3cd73fb1b9e64c435d19399f0623629d1b30d3ea214b615ee4bd952bb7
+  sha256: 6e635aad52457fc5932604f37a70b7ba7fc268dfa1d372a72ac93ef6dd74e19a
   patches:
     # bids-validator-deno is not yet available on conda-forge;
     # make it a soft dependency until a feedstock is created
